@@ -1,14 +1,25 @@
-### Hi, I'm Pavan 👋
+## Hi, I'm Pavan 👋
 
-Full stack software engineer with 5+ years of experience building React and TypeScript front ends and Java and Spring Boot microservices. Currently on Nordstrom's POS+ register platform, shipping checkout and payment features to AWS EKS with Kafka, PostgreSQL, and DynamoDB. I also build AI tooling with Claude agents and MCP servers. MS in Computer Science.
+**Full stack software engineer · React/TypeScript + Java/Spring Boot · 5+ years**
 
-### 🔨 Currently building: [B.O.O.L.E.A.N](https://www.boolean.page)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pavanreddyp-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pavanreddyp/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pavanpogula.netlify.app-00C7B7?logo=netlify&logoColor=white)](https://pavanpogula.netlify.app)
+[![boolean.page](https://img.shields.io/badge/Live_project-boolean.page-111111)](https://www.boolean.page)
 
-A full-stack job board built from direct company postings on Ashby, Greenhouse, and Lever boards, listing about 181,000 active jobs from about 5,000 companies.
+- 💼 Currently on Nordstrom's POS+ register platform, shipping checkout and payment features to AWS EKS with Kafka, PostgreSQL, and DynamoDB
+- 🖥️ Build React and TypeScript front ends and Java and Spring Boot microservices
+- 🤖 Build AI tooling with Claude agents and MCP servers
+- 🎓 MS in Computer Science
 
-- TypeScript batch scraper with adaptive concurrency, writing to Neon PostgreSQL through Prisma and publishing to an Upstash Redis cache
-- Express 5 REST API on Vercel and a React 19 + Redux Toolkit frontend
-- Scrapes, CI, and deploys automated with GitHub Actions
+---
+
+### 🔨 Featured: [B.O.O.L.E.A.N](https://www.boolean.page) · full-stack job board
+
+A job board built from direct company postings on Ashby, Greenhouse, and Lever boards, listing about 181,000 active jobs from about 5,000 companies.
+
+- **Scraper:** TypeScript batch scraper with adaptive concurrency, writing to Neon PostgreSQL through Prisma and publishing to an Upstash Redis cache
+- **API and UI:** Express 5 REST API on Vercel and a React 19 + Redux Toolkit frontend
+- **Automation:** scheduled scrapes, CI (Jest and Vitest suites), and deploys with smoke tests, all on GitHub Actions
 
 [Live site](https://www.boolean.page) · [Code](https://github.com/pavanpogula/job-scrapper)
 
@@ -22,8 +33,17 @@ A full-stack job board built from direct company postings on Ashby, Greenhouse, 
 ### 🧰 Tech I work with
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,java,spring,py,nodejs,express,postgres,dynamodb,redis,kafka,aws,docker,kubernetes,githubactions,materialui,redux,vite,jest,fastapi,prisma,vercel&perline=12" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,java,spring,py,nodejs,express,postgres,dynamodb,redis,kafka,aws,docker,kubernetes,githubactions,materialui,redux,vite,jest,fastapi,prisma,vercel&perline=12" alt="React, TypeScript, JavaScript, Java, Spring Boot, Python, Node.js, Express, PostgreSQL, DynamoDB, Redis, Kafka, AWS, Docker, Kubernetes, GitHub Actions, Material UI, Redux, Vite, Jest, FastAPI, Prisma, Vercel" />
 </p>
+
+| Area | Tools |
+|---|---|
+| **Frontend** | React, TypeScript, JavaScript, Redux Toolkit, Material UI, Vite, D3.js |
+| **Backend** | Java, Spring Boot, Node.js, Express, Python, FastAPI |
+| **Data** | PostgreSQL, DynamoDB, Redis, Kafka, Prisma |
+| **Cloud and DevOps** | AWS (EKS), Docker, Kubernetes, GitHub Actions, Vercel |
+| **Testing** | Jest, Vitest |
+| **AI** | Claude agents, MCP servers, Gemini |
 
 ### 🤝 Find me
 
